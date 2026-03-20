@@ -1,0 +1,13 @@
+warning: unused manifest key: toolchain
+   0.077467362s  INFO prepare_target{force=false package_id=ferr-os v0.1.0 (/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os) target="ferr-os"}: cargo::core::compiler::fingerprint: stale: changed "/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os/src/main.rs"
+   0.077484444s  INFO prepare_target{force=false package_id=ferr-os v0.1.0 (/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os) target="ferr-os"}: cargo::core::compiler::fingerprint:           (vs) "/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os/target/armv6zk-none-eabihf/debug/.fingerprint/ferr-os-067149493b9ceaf4/dep-bin-ferr-os"
+   0.077490869s  INFO prepare_target{force=false package_id=ferr-os v0.1.0 (/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os) target="ferr-os"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1773969955, nanos: 111493498 } < FileTime { seconds: 1773970005, nanos: 464443778 }
+   0.077555332s  INFO prepare_target{force=false package_id=ferr-os v0.1.0 (/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os) target="ferr-os"}: cargo::core::compiler::fingerprint: fingerprint dirty for ferr-os v0.1.0 (/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os)/Check { test: false }/TargetInner { name: "ferr-os", tested: false, benched: false, doc: true, ..: with_path("/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os/src/main.rs", Edition2024) }
+   0.077569062s  INFO prepare_target{force=false package_id=ferr-os v0.1.0 (/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os) target="ferr-os"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os/target/armv6zk-none-eabihf/debug/.fingerprint/ferr-os-067149493b9ceaf4/dep-bin-ferr-os", reference_mtime: FileTime { seconds: 1773969955, nanos: 111493498 }, stale: "/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os/src/main.rs", stale_mtime: FileTime { seconds: 1773970005, nanos: 464443778 } }))
+warning: ferr-os@0.1.0: interrupts-new.S: Assembler messages:
+warning: ferr-os@0.1.0: interrupts-new.S:70: Warning: if writeback register is in list, it must be the lowest reg in the list
+warning: ferr-os@0.1.0: interrupts-new.S:74: Warning: writeback of base register when in register list is UNPREDICTABLE
+warning: ferr-os@0.1.0: interrupts-new.S:79: Warning: if writeback register is in list, it must be the lowest reg in the list
+warning: ferr-os@0.1.0: interrupts-new.S:83: Warning: writeback of base register when in register list is UNPREDICTABLE
+    Checking ferr-os v0.1.0 (/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.28s

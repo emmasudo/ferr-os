@@ -1,0 +1,7 @@
+warning: unused manifest key: toolchain
+warning: ferr-os@0.1.0: interrupts-new.S: Assembler messages:
+warning: ferr-os@0.1.0: interrupts-new.S:70: Warning: if writeback register is in list, it must be the lowest reg in the list
+warning: ferr-os@0.1.0: interrupts-new.S:74: Warning: writeback of base register when in register list is UNPREDICTABLE
+warning: ferr-os@0.1.0: interrupts-new.S:79: Warning: if writeback register is in list, it must be the lowest reg in the list
+warning: ferr-os@0.1.0: interrupts-new.S:83: Warning: writeback of base register when in register list is UNPREDICTABLE
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s

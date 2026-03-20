@@ -1,0 +1,87 @@
+OUT_DIR = Some(/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os/target/armv6zk-none-eabihf/debug/build/ferr-os-32bf84c4bc43e5a6/out)
+OPT_LEVEL = Some(0)
+cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+TARGET = Some(armv6zk-none-eabihf)
+DEBUG = Some(true)
+CARGO_CFG_TARGET_FEATURE = Some(fpregs,trustzone,v5te,v6,v6k,vfp2)
+HOST = Some(x86_64-unknown-linux-gnu)
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=TARGET_CFLAGS
+TARGET_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_armv6zk_none_eabihf
+CFLAGS_armv6zk_none_eabihf = None
+cargo:rerun-if-env-changed=CFLAGS_armv6zk-none-eabihf
+CFLAGS_armv6zk-none-eabihf = None
+CARGO_ENCODED_RUSTFLAGS = Some(-Clink-arg=-z noexecstack-Clink-arg=--gc-sections-Clink-arg=-nostdlib-Clink-arg=-Tmemory.ld-Clink-arg=--fix-arm1176-Clink-arg=--use-blx)
+cargo:warning=interrupts-new.S: Assembler messages:
+cargo:warning=interrupts-new.S:70: Warning: if writeback register is in list, it must be the lowest reg in the list
+cargo:warning=interrupts-new.S:74: Warning: writeback of base register when in register list is UNPREDICTABLE
+cargo:warning=interrupts-new.S:79: Warning: if writeback register is in list, it must be the lowest reg in the list
+cargo:warning=interrupts-new.S:83: Warning: writeback of base register when in register list is UNPREDICTABLE
+cargo:rerun-if-env-changed=AR_armv6zk-none-eabihf
+AR_armv6zk-none-eabihf = None
+cargo:rerun-if-env-changed=AR_armv6zk_none_eabihf
+AR_armv6zk_none_eabihf = None
+cargo:rerun-if-env-changed=TARGET_AR
+TARGET_AR = None
+cargo:rerun-if-env-changed=AR
+AR = None
+cargo:rerun-if-env-changed=CROSS_COMPILE
+CROSS_COMPILE = None
+RUSTC_LINKER = Some(arm-none-eabi-ld)
+cargo:rerun-if-env-changed=ARFLAGS
+ARFLAGS = None
+cargo:rerun-if-env-changed=TARGET_ARFLAGS
+TARGET_ARFLAGS = None
+cargo:rerun-if-env-changed=ARFLAGS_armv6zk_none_eabihf
+ARFLAGS_armv6zk_none_eabihf = None
+cargo:rerun-if-env-changed=ARFLAGS_armv6zk-none-eabihf
+ARFLAGS_armv6zk-none-eabihf = None
+cargo:rustc-link-lib=static=interrupt_asm
+cargo:rustc-link-search=native=/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os/target/armv6zk-none-eabihf/debug/build/ferr-os-32bf84c4bc43e5a6/out
+cargo:rerun-if-changed=interrupts-new.S
+OUT_DIR = Some(/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os/target/armv6zk-none-eabihf/debug/build/ferr-os-32bf84c4bc43e5a6/out)
+OPT_LEVEL = Some(0)
+cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+TARGET = Some(armv6zk-none-eabihf)
+DEBUG = Some(true)
+CARGO_CFG_TARGET_FEATURE = Some(fpregs,trustzone,v5te,v6,v6k,vfp2)
+HOST = Some(x86_64-unknown-linux-gnu)
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=TARGET_CFLAGS
+TARGET_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_armv6zk_none_eabihf
+CFLAGS_armv6zk_none_eabihf = None
+cargo:rerun-if-env-changed=CFLAGS_armv6zk-none-eabihf
+CFLAGS_armv6zk-none-eabihf = None
+CARGO_ENCODED_RUSTFLAGS = Some(-Clink-arg=-z noexecstack-Clink-arg=--gc-sections-Clink-arg=-nostdlib-Clink-arg=-Tmemory.ld-Clink-arg=--fix-arm1176-Clink-arg=--use-blx)
+cargo:rerun-if-env-changed=AR_armv6zk-none-eabihf
+AR_armv6zk-none-eabihf = None
+cargo:rerun-if-env-changed=AR_armv6zk_none_eabihf
+AR_armv6zk_none_eabihf = None
+cargo:rerun-if-env-changed=TARGET_AR
+TARGET_AR = None
+cargo:rerun-if-env-changed=AR
+AR = None
+cargo:rerun-if-env-changed=CROSS_COMPILE
+CROSS_COMPILE = None
+RUSTC_LINKER = Some(arm-none-eabi-ld)
+cargo:rerun-if-env-changed=ARFLAGS
+ARFLAGS = None
+cargo:rerun-if-env-changed=TARGET_ARFLAGS
+TARGET_ARFLAGS = None
+cargo:rerun-if-env-changed=ARFLAGS_armv6zk_none_eabihf
+ARFLAGS_armv6zk_none_eabihf = None
+cargo:rerun-if-env-changed=ARFLAGS_armv6zk-none-eabihf
+ARFLAGS_armv6zk-none-eabihf = None
+cargo:rustc-link-lib=static=threads_asm
+cargo:rustc-link-search=native=/home/emma/Classes/CS140E/cs140e-26win/labs/ferr-os/target/armv6zk-none-eabihf/debug/build/ferr-os-32bf84c4bc43e5a6/out
+cargo:rerun-if-changed=threads-asm.S
+cargo:rustc-link-search=./wasm/
+cargo:rustc-link-lib=static=ffmpeg
